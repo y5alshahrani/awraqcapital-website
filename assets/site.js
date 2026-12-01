@@ -27,7 +27,9 @@
       { h: 'dashboards.html', enOnly: true, t: { en: 'Feasibility dashboards', ar: 'لوحات الجدوى' },
         d: { en: 'Ten simulations across land, capital and funds', ar: 'عشر لوحات محاكاة للأراضي ورأس المال والصناديق' } }
     ] },
-    { t: { en: 'Financing & capital', ar: 'التمويل ورأس المال' }, items: [
+    { t: { en: 'Wealth & capital', ar: 'الثروة ورأس المال' }, items: [
+      { h: 'family-wealth.html', t: { en: 'Family wealth architecture', ar: 'هندسة الثروة العائلية' },
+        d: { en: 'Three pillars, calculators and an illustrative family dashboard', ar: 'ثلاث ركائز وحاسبات ولوحة عائلية توضيحية' } },
       { h: 'financing.html', t: { en: 'Financing solutions', ar: 'حلول التمويل' },
         d: { en: 'Sharia-compliant financing, led to closing by a co-investor', ar: 'تمويل متوافق مع الشريعة يقوده شريك مستثمر حتى الإغلاق' } },
       { h: 'sukuk.html', t: { en: 'Sukuk advisory', ar: 'استشارات الصكوك' },
